@@ -73,6 +73,6 @@
 
 <br/><br/>
 
-<img src="assets/footer.svg" width="100%" alt="Sachintha — Code today. Build tomorrow."/>
+<img src="assets/footer.svg" width="100%" alt="Sachintha — ode today. Build tomorrow."/>
 
 </div>
